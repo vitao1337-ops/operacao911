@@ -1,0 +1,31 @@
+.editorial { font-family: var(--font-editorial); font-weight: 400; color: var(--color-primary); }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); padding-bottom: var(--space-6); border-bottom: 1px solid var(--color-border); }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.filters button { border: 1px solid transparent; border-radius: var(--radius-pill); min-height: 42px; padding: .7rem 1rem; color: var(--color-muted); background: transparent; font-size: var(--text-sm); transition: background var(--transition-fast); }
+.filters .filterActive { background: rgba(225,211,244,.65); color: var(--color-primary); border-color: rgba(137,105,182,.12); }
+.search { display: flex; align-items: center; gap: var(--space-3); border: 1px solid rgba(255,255,255,.9); border-radius: var(--radius-pill); background: var(--color-glass); padding: .8rem 1rem; color: #98859f; }
+.search input { width: 220px; border: 0; padding: .2rem 0; background: transparent; color: var(--color-ink); }
+.search input::placeholder { color: #918295; font-size: var(--text-sm); }
+.results { color: var(--color-muted); font-size: var(--text-xs); margin: var(--space-6) 0; }
+.grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-5); }
+.material { display: flex; flex-direction: column; min-width: 0; padding: var(--space-6); border-radius: var(--radius-lg); border: 1px solid rgba(255,255,255,.8); box-shadow: var(--shadow-card); background: var(--color-glass); }
+.materialTop { display: flex; align-items: center; justify-content: space-between; }
+.materialIcon { width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid rgba(134,106,168,.14); background: #efe7f7; border-radius: var(--radius-sm); color: #9271b0; }
+.tag { color: #9a829f; text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; margin-top: var(--space-6); }
+.material h2 { font-size: 1.35rem; line-height: 1.3; letter-spacing: -.035em; margin: var(--space-3) 0 var(--space-4); }
+.material > p { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.75; flex: 1; }
+.materialBottom { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); margin-top: var(--space-6); border-top: 1px solid var(--color-border); padding-top: var(--space-3); }
+.materialBottom > span { font-size: .75rem; color: #9a829f; }
+.materialBottom > button { min-height: 42px; padding: .5rem .3rem; font-size: var(--text-xs); }
+.dialog { border: 1px solid rgba(255,255,255,.9); border-radius: var(--radius-lg); background: #faf7f2; color: var(--color-ink); width: min(680px,calc(100% - 32px)); max-height: 88dvh; padding: 0; box-shadow: 0 24px 100px rgba(49,31,65,.2); }
+.dialog::backdrop { background: rgba(51,36,64,.3); backdrop-filter: blur(6px); }
+.dialogInner { padding: var(--space-8); display: grid; gap: var(--space-5); }
+.dialogInner header { display: flex; align-items: center; gap: var(--space-3); }
+.dialogInner header h2 { flex: 1; font-size: 1.4rem; line-height: 1.4; letter-spacing: -.035em; }
+.dialogInner header > button { padding: .5rem; flex-shrink: 0; }
+.dialogIcon { color: var(--color-primary); flex-shrink: 0; }
+.materialText { padding: var(--space-6); margin: 0; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: rgba(233,224,242,.32); font: var(--text-sm)/1.9 var(--font-body); white-space: pre-wrap; overflow-wrap: anywhere; }
+.dialogInner footer { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: flex-end; }
+.downloadLink { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); border: 1px solid transparent; border-radius: var(--radius-pill); padding: .8rem 1.4rem; font-size: var(--text-sm); font-weight: 600; color: #fffaf7; background: linear-gradient(135deg,#8765c3,var(--color-primary)); box-shadow: var(--shadow-purple); }
+@media (max-width: 1000px) { .grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .toolbar { flex-wrap: wrap; } }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } .toolbar { align-items: stretch; flex-direction: column; gap: var(--space-4); } .search input { width: 100%; } .filters { justify-content: space-between; gap: 0; } .filters button { padding-inline: .75rem; } .dialogInner { padding: var(--space-5); } .dialogInner header h2 { font-size: 1.2rem; } .materialText { padding: var(--space-5); } }

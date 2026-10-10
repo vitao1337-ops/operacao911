@@ -1,0 +1,31 @@
+.back { display: inline-block; color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-8); text-decoration: underline; text-underline-offset: 5px; }
+.hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: var(--space-12); align-items: center; margin-bottom: var(--space-12); }
+.badges { display: flex; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-6); }
+.hero h1 { font-size: clamp(2.8rem,4.5vw,3.6rem); letter-spacing: -.05em; }
+.hero h1 em { display: inline-block; font-family: var(--font-editorial); font-weight: 400; color: var(--color-primary); font-size: .82em; margin-top: .6rem; }
+.hero > div > p { color: var(--color-muted); line-height: 1.8; margin: var(--space-6) 0; max-width: 530px; }
+.meta { display: flex; flex-wrap: wrap; gap: var(--space-5); font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-6); }
+.meta > span { display: flex; align-items: center; gap: var(--space-2); }
+.instructor { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-8); }
+.avatar { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: #ded1ea; color: #70558d; font-size: .75rem; }
+.instructor strong { display: block; font-size: var(--text-sm); font-weight: 550; }
+.instructor > div > span { display: block; font-size: .75rem; color: var(--color-muted); margin-top: .35rem; }
+.heroNote { border: 1px solid rgba(255,255,255,.8); border-radius: var(--radius-xl); padding: var(--space-10); background: radial-gradient(ellipse at 100% 0%,#e6d8f5,transparent 70%),#dfcfeb; color: #69517e; box-shadow: var(--shadow-card); }
+.heroNote > span { font-size: .75rem; letter-spacing: .12em; }
+.heroNote h2 { font-size: 2.65rem; letter-spacing: -.05em; line-height: 1.13; margin-top: var(--space-8); color: #523963; }
+.heroNote h2 em { font-family: var(--font-editorial); font-weight: 400; }
+.hero .heroNote p { color: #826a93; font-size: var(--text-sm); margin-bottom: 0; }
+.content { display: grid; grid-template-columns: 1.45fr 1fr; gap: var(--space-8); align-items: start; }
+.sectionHead { display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6); }
+.sectionHead h2 { font-size: 1.4rem; letter-spacing: -.03em; }
+.sectionHead > span { font-size: var(--text-xs); color: var(--color-muted); flex-shrink: 0; }
+.enrollment { position: sticky; top: var(--space-8); display: grid; gap: var(--space-5); }
+.eyebrow { font-size: .75rem; color: var(--color-muted); letter-spacing: .11em; line-height: 1.5; }
+.enrollment h2 { font-size: 1.6rem; line-height: 1.2; letter-spacing: -.03em; }
+.enrollment p { color: var(--color-muted); font-size: var(--text-xs); }
+.includes { display: grid; gap: var(--space-4); padding-top: var(--space-5); border-top: 1px solid var(--color-border); }
+.includes span { display: flex; gap: var(--space-3); align-items: center; color: var(--color-muted); font-size: var(--text-xs); line-height: 1.6; }
+.includes svg { color: var(--color-primary); flex-shrink: 0; }
+.enrollment > a:last-child { color: var(--color-primary); font-size: var(--text-xs); text-decoration: underline; text-underline-offset: 4px; line-height: 1.6; }
+.demoNotice { margin: var(--space-6) var(--space-2); color: var(--color-muted); font-size: var(--text-xs); line-height: 1.7; }
+@media (max-width: 800px) { .hero { grid-template-columns: 1fr; gap: var(--space-8); } .heroNote { display: none; } .content { grid-template-columns: 1fr; } .content > aside { order: -1; } .enrollment { position: static; } }

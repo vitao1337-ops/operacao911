@@ -1,0 +1,6 @@
+.brand { display: inline-flex; gap: var(--space-3); align-items: center; flex-shrink: 0; }
+.mark { position: relative; display: grid; place-items: center; width: 42px; height: 44px; color: var(--color-primary); font-size: 1.5rem; font-weight: 650; letter-spacing: -.15em; padding-right: .12em; border: 1px solid rgba(119,88,181,.24); border-radius: 14px; background: rgba(239,230,251,.45); }
+.dot { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: var(--color-primary); top: 7px; right: 8px; }
+.name { font-weight: 600; font-size: 1.15rem; letter-spacing: -.04em; line-height: 1.2; }
+.number { font-weight: 450; color: var(--color-primary); }
+.name small { display: block; font-size: .6rem; letter-spacing: .18em; color: var(--color-muted); margin-top: 4px; font-weight: 450; }

@@ -1,0 +1,21 @@
+.editorial { font-family: var(--font-editorial); font-weight: 400; color: var(--color-primary); }
+.grid { display: grid; grid-template-columns: .8fr 1.4fr; gap: var(--space-8); }
+.identity { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.avatar { display: grid; place-items: center; height: 84px; width: 84px; margin: var(--space-4) 0 var(--space-6); background: radial-gradient(ellipse at 75% 15%,#ebdef7,transparent 70%),#d9c5e9; border: 1px solid rgba(255,255,255,.9); border-radius: 50%; color: #9776af; font-size: 2.4rem; font-family: var(--font-editorial); }
+.identity h2 { font-size: 1.5rem; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.identity > p { color: var(--color-muted); font-size: var(--text-xs); margin-top: var(--space-3); overflow-wrap: anywhere; }
+.label { display: flex; align-items: center; gap: .5rem; border-radius: var(--radius-pill); padding: .6rem .9rem; font-size: .75rem; color: var(--color-primary); background: var(--color-soft); margin-top: var(--space-6); }
+.personalNote { width: 100%; margin-top: var(--space-8); border-top: 1px solid var(--color-border); padding: var(--space-8) 0; }
+.personalNote h3 { font-size: 1.8rem; line-height: 1.2; letter-spacing: -.04em; }
+.personalNote h3 em { font-family: var(--font-editorial); font-weight: 400; color: var(--color-primary); }
+.personalNote p { margin-top: var(--space-5); color: var(--color-muted); font-size: var(--text-sm); line-height: 1.7; }
+.formHeading { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-8); color: var(--color-primary); }
+.formHeading h2 { color: var(--color-ink); font-size: 1.5rem; letter-spacing: -.035em; }
+.formCard form { display: grid; justify-items: start; gap: var(--space-6); }
+.formCard label { width: 100%; display: grid; gap: var(--space-3); font-size: var(--text-sm); font-weight: 500; }
+.formCard input,.formCard textarea { width: 100%; padding: 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-glass); color: var(--color-ink); line-height: 1.6; }
+.formCard textarea { min-height: 116px; resize: vertical; }
+.formCard textarea::placeholder { color: #9e909f; }
+.privacy { display: flex; gap: .5rem; align-items: center; margin-top: var(--space-6); color: var(--color-muted); font-size: .75rem; line-height: 1.6; }
+.privacy svg { flex-shrink: 0; }
+@media (max-width: 750px) { .grid { grid-template-columns: 1fr; gap: var(--space-6); } .personalNote { display: none; } .identity { padding-bottom: var(--space-8); } }

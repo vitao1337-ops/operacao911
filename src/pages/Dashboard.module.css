@@ -1,0 +1,45 @@
+.name { font-family: var(--font-editorial); font-weight: 400; color: var(--color-primary); }
+.topGrid { display: grid; grid-template-columns: 1.55fr 1fr; gap: var(--space-6); }
+.continueCard { position: relative; overflow: hidden; padding: var(--space-8); border: 1px solid rgba(255,255,255,.8); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); background: radial-gradient(ellipse at 100% 0%,rgba(235,223,250,.85),transparent 80%),linear-gradient(135deg,#d9c7ed,#e8ddef); }
+.continueTop { display: flex; justify-content: space-between; align-items: center; }
+.courseNumber { font-size: var(--text-xs); letter-spacing: .13em; color: #8c72a4; }
+.continueCard > h2 { margin: var(--space-8) 0 var(--space-4); color: #463153; font-size: clamp(2rem,3.3vw,2.8rem); letter-spacing: -.04em; }
+.continueCard > h2 em { font-family: var(--font-editorial); font-size: .88em; font-weight: 400; line-height: 1.5; color: #725487; }
+.continueCard > p { line-height: 1.65; color: #7d658f; font-size: var(--text-sm); }
+.lessonBox { margin-top: var(--space-8); padding: var(--space-6); border: 1px solid rgba(255,255,255,.55); border-radius: var(--radius-md); background: rgba(255,250,255,.4); }
+.lessonBox > span { display: flex; align-items: center; gap: var(--space-2); font-size: .75rem; letter-spacing: .09em; color: #78598f; }
+.lessonBox h3 { margin: var(--space-4) 0 var(--space-2); font-size: 1.4rem; letter-spacing: -.03em; }
+.lessonBox p { color: #7d658f; font-size: var(--text-xs); line-height: 1.6; }
+.lessonBox > a { margin-top: var(--space-6); }
+.sideCards { display: grid; gap: var(--space-6); grid-template-rows: 1fr auto; }
+.eyebrow { color: var(--color-muted); font-size: .75rem; letter-spacing: .13em; }
+.bigProgress { font-size: 4.3rem; line-height: 1; margin: var(--space-6) 0; font-weight: 450; letter-spacing: -.06em; color: var(--color-primary); }
+.bigProgress > span { font-size: 1.6rem; margin-left: .15rem; }
+.progressCard h2 { font-size: 1.1rem; font-weight: 500; line-height: 1.4; }
+.progressCard p { margin: var(--space-3) 0 var(--space-5); color: var(--color-muted); font-size: var(--text-xs); }
+.steps { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: var(--space-4); }
+.steps span { display: grid; place-items: center; width: 15px; height: 15px; border: 1px solid #d4c5e4; border-radius: 50%; }
+.steps .done { color: white; background: var(--color-primary); border-color: var(--color-primary); }
+.progressCard > a, .supportCard a { display: inline-block; font-size: var(--text-xs); color: var(--color-primary); margin-top: var(--space-6); text-decoration: underline; text-underline-offset: 4px; }
+.supportCard { display: flex; gap: var(--space-4); padding: var(--space-6); }
+.supportIcon { display: grid; place-items: center; background: var(--color-soft); width: 42px; height: 42px; flex-shrink: 0; border-radius: var(--radius-sm); color: var(--color-primary); }
+.supportCard h3 { font-size: 1rem; margin-bottom: var(--space-2); }
+.supportCard p { font-size: var(--text-xs); color: var(--color-muted); line-height: 1.7; }
+.supportCard a { margin-top: var(--space-3); }
+.nextSection { margin-top: var(--space-10); }
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-5); }
+.sectionHeader h2 { font-size: 1.35rem; letter-spacing: -.03em; }
+.sectionHeader > span { font-size: var(--text-xs); color: var(--color-muted); }
+.lessonList { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-4); }
+.lessonRow { min-width: 0; display: flex; align-items: center; gap: var(--space-3); padding: var(--space-5); background: var(--color-glass); border: 1px solid rgba(255,255,255,.8); border-radius: var(--radius-md); transition: box-shadow var(--transition-fast); }
+.lessonRow:hover { box-shadow: var(--shadow-soft); }
+.rowIndex { flex-shrink: 0; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #ece4f4; color: #8868a3; font-size: var(--text-xs); }
+.lessonRow h3 { font-size: var(--text-sm); line-height: 1.5; }
+.lessonRow > div { flex: 1; }
+.lessonRow > div > span { display: block; font-size: .75rem; margin-top: .4rem; color: var(--color-muted); line-height: 1.5; }
+.playIcon { color: #9c81b6; flex-shrink: 0; }
+.note { display: flex; align-items: center; justify-content: center; gap: var(--space-3); margin-top: var(--space-10); color: #8c779e; }
+.note p { font-family: var(--font-editorial); font-size: 1.15rem; font-style: italic; line-height: 1.6; }
+.note > span { font-size: .75rem; flex-shrink: 0; }
+@media (max-width: 950px) { .topGrid { grid-template-columns: 1.3fr 1fr; } .lessonList { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .topGrid { grid-template-columns: 1fr; } .sideCards { grid-template-columns: 1fr; } .continueCard { padding: var(--space-6); } .note { flex-wrap: wrap; justify-content: flex-start; } .note p { flex: 1; min-width: 220px; } .note > span { margin-left: 30px; } }

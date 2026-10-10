@@ -1,0 +1,26 @@
+.page { min-height: 100dvh; background: radial-gradient(ellipse at 85% 0%,#e7ddf1,transparent 50%),var(--color-bg); }
+.header { max-width: 1240px; margin: 0 auto; padding: var(--space-6); display: flex; align-items: center; gap: var(--space-6); }
+.header > a:last-child { margin-left: auto; font-size: var(--text-sm); color: var(--color-muted); }
+.main { max-width: 1120px; padding: var(--space-10) var(--space-6) var(--space-16); margin: 0 auto; display: grid; gap: var(--space-6); }
+.stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-5); margin-top: var(--space-6); }
+.stats > section { display: grid; gap: var(--space-4); }
+.stats svg { color: #9c7fb6; }
+.stats strong { font-size: 2.6rem; font-weight: 450; color: var(--color-primary); }
+.stats span { font-size: var(--text-sm); color: var(--color-muted); }
+.courses { margin-top: var(--space-8); }
+.courses h2 { font-size: 1.5rem; margin-bottom: var(--space-6); letter-spacing: -.03em; }
+.courseList { display: grid; gap: var(--space-4); }
+.courseRow { display: flex; justify-content: space-between; align-items: center; gap: var(--space-6); }
+.courseRow h3 { margin: var(--space-3) 0 var(--space-2); font-size: 1.3rem; }
+.courseRow p { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.6; }
+.courseRow button { flex-shrink: 0; }
+.editorHeading { display: flex; align-items: center; gap: var(--space-4); justify-content: space-between; margin-bottom: var(--space-6); }
+.editorHeading h2 { font-size: 1.5rem; }
+.editor form { display: grid; gap: var(--space-5); justify-items: start; }
+.editor label { display: grid; gap: var(--space-3); font-size: var(--text-sm); width: 100%; }
+.editor input,.editor textarea,.editor select { padding: 1rem; width: 100%; border: 1px solid var(--color-border); background: rgba(255,255,255,.7); border-radius: var(--radius-sm); color: var(--color-ink); }
+.editor textarea { min-height: 130px; resize: vertical; line-height: 1.7; }
+.commercial { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+.commercial h2 { font-size: 1.45rem; letter-spacing: -.03em; }
+.commercial p { max-width: 660px; line-height: 1.7; color: var(--color-muted); font-size: var(--text-sm); }
+@media (max-width: 700px) { .header { flex-wrap: wrap; gap: var(--space-4); } .header > a:last-child { width: 100%; margin-left: 0; } .stats { grid-template-columns: 1fr; } .courseRow { flex-direction: column; align-items: flex-start; } }

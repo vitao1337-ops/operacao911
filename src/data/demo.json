@@ -1,0 +1,310 @@
+{
+  "courses": [
+    {
+      "id": "00000911-0000-4000-8000-000000000001",
+      "product_id": "00000911-0000-4000-8000-000000000002",
+      "slug": "do-zero-ao-sistema",
+      "title": "Do Zero ao Sistema",
+      "subtitle": "Método 911 na Prática",
+      "description": "Transforme uma ideia em um sistema próprio com o Método 911: construção guiada por IA, da direção inicial ao cuidado com cada entrega. Uma etapa de cada vez, com contexto, prática e validação.",
+      "level": "Comece do zero",
+      "duration_minutes": 156,
+      "cover_tone": "lavender",
+      "instructor_name": "Vitor Margiotta",
+      "instructor_role": "Criador da Nine One One",
+      "access_mode": "free",
+      "is_demo": true,
+      "status": "published"
+    }
+  ],
+  "modules": [
+    {
+      "id": "00000911-0000-4000-8000-000000000010",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "title": "Antes do primeiro prompt",
+      "description": "A ideia ganha direção antes de ganhar código.",
+      "position": 1
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000011",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "title": "Conversar para construir",
+      "description": "Dê contexto, peça clareza e construa em etapas.",
+      "position": 2
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000012",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "title": "Do rascunho ao sistema",
+      "description": "Interface, dados e uma jornada que funciona.",
+      "position": 3
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000013",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "title": "Seu projeto no mundo",
+      "description": "Teste, revise acessos e prepare a publicação.",
+      "position": 4
+    }
+  ],
+  "lessons": [
+    {
+      "id": "00000911-0000-4000-8000-000000000030",
+      "module_id": "00000911-0000-4000-8000-000000000010",
+      "title": "Uma ideia que resolve algo",
+      "duration_minutes": 12,
+      "position": 1,
+      "is_preview": true
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000031",
+      "module_id": "00000911-0000-4000-8000-000000000010",
+      "title": "Recorte o primeiro problema",
+      "duration_minutes": 14,
+      "position": 2,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000032",
+      "module_id": "00000911-0000-4000-8000-000000000010",
+      "title": "Seu mapa de construção",
+      "duration_minutes": 13,
+      "position": 3,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000033",
+      "module_id": "00000911-0000-4000-8000-000000000011",
+      "title": "Contexto antes do código",
+      "duration_minutes": 12,
+      "position": 1,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000034",
+      "module_id": "00000911-0000-4000-8000-000000000011",
+      "title": "Um prompt, uma etapa",
+      "duration_minutes": 14,
+      "position": 2,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000035",
+      "module_id": "00000911-0000-4000-8000-000000000011",
+      "title": "Como revisar o que a IA fez",
+      "duration_minutes": 13,
+      "position": 3,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000036",
+      "module_id": "00000911-0000-4000-8000-000000000012",
+      "title": "A primeira interface",
+      "duration_minutes": 12,
+      "position": 1,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000037",
+      "module_id": "00000911-0000-4000-8000-000000000012",
+      "title": "Dados que fazem sentido",
+      "duration_minutes": 14,
+      "position": 2,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000038",
+      "module_id": "00000911-0000-4000-8000-000000000012",
+      "title": "Conectando a jornada",
+      "duration_minutes": 13,
+      "position": 3,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000039",
+      "module_id": "00000911-0000-4000-8000-000000000013",
+      "title": "Testar com olhos de usuário",
+      "duration_minutes": 12,
+      "position": 1,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000040",
+      "module_id": "00000911-0000-4000-8000-000000000013",
+      "title": "Acesso e cuidado com dados",
+      "duration_minutes": 14,
+      "position": 2,
+      "is_preview": false
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000041",
+      "module_id": "00000911-0000-4000-8000-000000000013",
+      "title": "Preparar a primeira publicação",
+      "duration_minutes": 13,
+      "position": 3,
+      "is_preview": false
+    }
+  ],
+  "materials": [
+    {
+      "id": "00000911-0000-4000-8000-000000000060",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "lesson_id": "00000911-0000-4000-8000-000000000030",
+      "title": "O briefing que dá direção",
+      "description": "Um prompt para organizar problema, público e primeira versão.",
+      "kind": "prompt",
+      "tag": "Primeiros passos",
+      "access_mode": "course",
+      "is_demo": true
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000061",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "lesson_id": null,
+      "title": "Mapa da primeira versão",
+      "description": "Um guia para recortar o que você vai construir primeiro.",
+      "kind": "guide",
+      "tag": "Planejamento",
+      "access_mode": "course",
+      "is_demo": true
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000062",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "lesson_id": null,
+      "title": "Revisar uma entrega da IA",
+      "description": "Perguntas para entender a implementação antes de continuar.",
+      "kind": "prompt",
+      "tag": "Construção",
+      "access_mode": "course",
+      "is_demo": true
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000063",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "lesson_id": null,
+      "title": "Antes de publicar",
+      "description": "Uma lista curta para conferir a jornada completa.",
+      "kind": "checklist",
+      "tag": "Entrega",
+      "access_mode": "course",
+      "is_demo": true
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000064",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "lesson_id": null,
+      "title": "Construir uma etapa por vez",
+      "description": "Um modelo de pedido com escopo e critério de aceite.",
+      "kind": "prompt",
+      "tag": "Construção",
+      "access_mode": "course",
+      "is_demo": true
+    },
+    {
+      "id": "00000911-0000-4000-8000-000000000065",
+      "course_id": "00000911-0000-4000-8000-000000000001",
+      "lesson_id": null,
+      "title": "Caderno de construção",
+      "description": "Um registro simples das decisões do seu projeto.",
+      "kind": "guide",
+      "tag": "Planejamento",
+      "access_mode": "course",
+      "is_demo": true
+    }
+  ],
+  "lessonContents": [
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000030",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Descreva uma situação real que você quer facilitar.\n\n2. Escreva quem vai usar e qual resultado essa pessoa precisa alcançar.\n\n3. Escolha uma ação pequena para a primeira versão.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": "/demo/primeiro-passo.mp4"
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000031",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Liste o que a primeira versão deve permitir.\n\n2. Separe o que é essencial do que pode vir depois.\n\n3. Escreva uma frase que diga quando essa versão estará pronta.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000032",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Desenhe a sequência de telas sem pensar no visual ainda.\n\n2. Indique os dados necessários em cada etapa.\n\n3. Defina como você vai conferir se cada etapa funciona.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000033",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Conte à IA o problema e o público antes de pedir código.\n\n2. Informe as regras do projeto e o que não pode mudar.\n\n3. Peça que ela liste o que ainda precisa saber.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000034",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Peça uma única parte funcional por vez.\n\n2. Defina um critério simples para aceitar a entrega.\n\n3. Teste essa parte antes de pedir a próxima.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000035",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Pergunte onde os dados são gravados e quem pode vê-los.\n\n2. Confira estados de carregamento, erro e sucesso.\n\n3. Peça uma explicação sobre as escolhas que você não entendeu.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000036",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Comece pela tarefa principal do usuário.\n\n2. Construa com textos reais e estados de erro visíveis.\n\n3. Abra a interface no celular antes de expandir o projeto.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000037",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Liste entidades e os vínculos entre elas.\n\n2. Guarde somente os dados de que você precisa.\n\n3. Defina quem pode ler e alterar cada informação.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000038",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Percorra a jornada do início ao fim.\n\n2. Confira se os dados continuam disponíveis ao recarregar.\n\n3. Conserte os pontos que impedem a tarefa principal.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000039",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Teste a jornada em uma janela sem login.\n\n2. Navegue apenas com o teclado e confira o celular.\n\n3. Registre problemas com os passos para reproduzir.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000040",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Confira se um usuário consegue acessar dados de outro.\n\n2. Mantenha credenciais de servidor fora do navegador.\n\n3. Valide permissões no backend, além dos menus da interface.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    },
+    {
+      "lesson_id": "00000911-0000-4000-8000-000000000041",
+      "body": "Conteúdo demonstrativo da RUN 01. Esta aula apresenta a estrutura de estudo; o conteúdo final ainda será gravado.\n\n1. Revise as variáveis de ambiente e as instruções de execução.\n\n2. Confirme que a versão local compila sem erros.\n\n3. Prepare um lançamento pequeno para colher feedback.\n\nNa prática: anote suas respostas e escolha um próximo passo que você consiga verificar.",
+      "video_url": null
+    }
+  ],
+  "materialContents": [
+    {
+      "material_id": "00000911-0000-4000-8000-000000000060",
+      "body": "Você vai me ajudar a planejar um sistema.\n\nMeu problema é: [descreva uma situação real].\nQuem vai usar: [público].\nA primeira tarefa é: [ação principal].\nRestrições: [tempo, orçamento, plataforma e cuidados com dados].\n\nAntes de escrever código, faça perguntas sobre os pontos indefinidos. Depois, proponha uma primeira versão pequena e um critério verificável de sucesso.",
+      "filename": "briefing-911.md"
+    },
+    {
+      "material_id": "00000911-0000-4000-8000-000000000061",
+      "body": "# Mapa da primeira versão\n\nConteúdo demonstrativo · Operação911\n\n1. Qual situação você quer facilitar?\n2. Quem sente esse problema?\n3. Qual única ação a primeira versão deve permitir?\n4. Quais dados essa ação precisa?\n5. Quem pode ler e alterar esses dados?\n6. Como você vai verificar que a ação funcionou?\n\nO que pode ficar para depois: __________\nPróximo passo verificável: __________",
+      "filename": "mapa-primeira-versao.md"
+    },
+    {
+      "material_id": "00000911-0000-4000-8000-000000000062",
+      "body": "Revise a etapa que acabamos de construir.\n\nExplique quais arquivos mudaram, onde os dados são guardados e como as permissões são verificadas.\nListe os casos de erro e como reproduzi-los.\nMostre um roteiro de teste da tarefa principal.\nNão altere outras partes do projeto durante esta revisão.",
+      "filename": "revisao-entrega.md"
+    },
+    {
+      "material_id": "00000911-0000-4000-8000-000000000063",
+      "body": "# Antes de publicar\n\nConteúdo demonstrativo · Operação911\n\n- [ ] A tarefa principal funciona do começo ao fim.\n- [ ] O celular não apresenta cortes ou rolagem lateral.\n- [ ] Os formulários exibem erros e confirmação.\n- [ ] Uma sessão não acessa dados de outra pessoa.\n- [ ] O servidor verifica permissões.\n- [ ] Credenciais privadas não estão no frontend.\n- [ ] O build local termina sem erros.\n- [ ] As instruções de execução foram conferidas.\n- [ ] Existe uma forma de colher feedback.",
+      "filename": "antes-de-publicar.md"
+    },
+    {
+      "material_id": "00000911-0000-4000-8000-000000000064",
+      "body": "Implemente somente esta etapa: [descrição].\n\nEstado atual: [o que já funciona].\nArquivos relevantes: [se conhecidos].\nRestrições: [o que deve ser preservado].\nCritério de aceite: [comportamento observável].\n\nTeste a tarefa principal localmente. Ao finalizar, diga o que ficou funcional e o que depende de configuração. Não faça deploy sem autorização.",
+      "filename": "pedido-por-etapa.md"
+    },
+    {
+      "material_id": "00000911-0000-4000-8000-000000000065",
+      "body": "# Meu caderno de construção\n\nConteúdo demonstrativo · Operação911\n\nData: __________\nEtapa atual: __________\nO que consegui construir: __________\nO que testei: __________\nO que não funcionou: __________\nDecisão tomada e motivo: __________\nPróximo passo pequeno: __________",
+      "filename": "caderno-de-construcao.md"
+    }
+  ]
+}
